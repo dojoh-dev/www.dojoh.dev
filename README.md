@@ -1,4 +1,4 @@
-# dojoh-dev/reporter
+# www.dojoh.dev
 
 This repository is the **public issue entrypoint** for the `dojoh-dev` organisation.
 
